@@ -1,4 +1,5 @@
 # Conociendo uso de Git
+![Imagen de loja](https://raw.githubusercontent.com/stevejr23/programacion-1920/master/loja.jpg)
 ## Listado de comandos principales 
 * git clone [dirección de repositorio]
 * git add. [agregar comandos]
