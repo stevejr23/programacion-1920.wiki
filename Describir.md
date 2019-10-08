@@ -1,2 +1,3 @@
 como instalar java y python
-poner imagenes
+poner imagenes para el jueves
+
