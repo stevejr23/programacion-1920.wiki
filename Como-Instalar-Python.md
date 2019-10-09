@@ -3,7 +3,7 @@
 <img src="https://raw.githubusercontent.com/stevejr23/programacion-1920/master/Primera.png" width="500">
 
 2. Ingresar al link de la página para poder descargar Python
-[Python](https://www.oracle.com/technetwork/es/java/javase/downloads/index.html)
+[Python](https://www.python.org/downloads/)
 <img src="https://raw.githubusercontent.com/stevejr23/programacion-1920/master/Segundo.png" width="500">
 
 3. Hacer Click donde dice Descargar 
