@@ -2,7 +2,7 @@
 1. Abrir el navegador de nuestra preferencia
 <img src="https://raw.githubusercontent.com/stevejr23/programacion-1920/master/Primera.png" width="500">
 
-2. Ingresar al link de la página para poder descargar Python
+2. Ingresar el link de la página para poder descargar Python
 [Python](https://www.python.org/downloads/)
 <img src="https://raw.githubusercontent.com/stevejr23/programacion-1920/master/Segundo.png" width="500">
 
