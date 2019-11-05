@@ -1,0 +1,1 @@
+consultar operaciones logicas, relaciones y aritmeticas en lenguaje python con bibliografia
